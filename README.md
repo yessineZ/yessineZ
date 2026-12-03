@@ -9,11 +9,11 @@
 
 <p align="left"> <a href="https://twitter.com/miistyeu" target="blank"><img src="https://img.shields.io/twitter/follow/miistyeu?logo=twitter&style=for-the-badge" alt="miistyeu" /></a> </p>
 
-- Web and Mobile Developer using JavaScript frameworks
+- DevOps Enginner & FullStack JavaScript Developer
 
 - 🌱 I’m currently learning Devops 
 
-- 💬 Ask me about **Node.js, Reactjs , NextJs , ReactNative , JavaScript... , Docker or anything [here](https://github.com/yessineZ/yessineZ/issues)**
+- 💬 Ask me about **Node.js , NestJs, Reactjs , NextJs , ReactNative , JavaScript , Kubernetes , Gitlab , Github , Terraform , Ansible , Prometheus , Grafana , ... , Docker or anything [here](https://github.com/yessineZ/yessineZ/issues)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
